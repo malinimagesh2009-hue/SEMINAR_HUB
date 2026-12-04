@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SeminarHub - College Seminar Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎓 SeminarHub</h1>
+        <p>College Seminar Registration Portal</p>
+    </header>
+
+    <main>
+        <section class="seminars">
+            <h2>Upcoming Seminars</h2>
+
+            <article class="seminar">
+                <h3>Web Development Workshop</h3>
+                <p>Learn HTML, CSS and JavaScript.</p>
+                <p>Date: 15 December 2026</p>
+            </article>
+
+            <article class="seminar">
+                <h3>Artificial Intelligence Seminar</h3>
+                <p>Explore the future of AI technology.</p>
+                <p>Date: 20 December 2026</p>
+            </article>
+
+            <article class="seminar">
+                <h3>Cyber Security Awareness</h3>
+                <p>Learn about online safety and security.</p>
+                <p>Date: 25 December 2026</p>
+            </article>
+        </section>
+
+        <section class="registration">
+            <h2>Register for a Seminar</h2>
+
+            <form id="registrationForm">
+
+                <label>Student Name:</label>
+                <input type="text" id="name"
+                       placeholder="Enter your name" required>
+
+                <label>Email Address:</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+
+                <label>Select Seminar:</label>
+                <select id="seminar" required>
+                    <option value="">Choose a seminar</option>
+                    <option>Web Development Workshop</option>
+                    <option>Artificial Intelligence Seminar</option>
+                    <option>Cyber Security Awareness</option>
+                </select>
+
+                <label>Registration Date:</label>
+                <input type="date" id="date" required>
+
+                <button type="submit">Register Now</button>
+
+            </form>
+
+            <p id="message"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 SeminarHub | College Seminar Portal</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
